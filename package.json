@@ -1,0 +1,17 @@
+{
+  "name": "openwordcaptions",
+  "version": "1.0.0",
+  "description": "OpenWordCaptions: Word-by-word caption timing as SRT and karaoke ASS (timing estimate labelled). In simple words: paste transcript and download word-by-word captions for reels. Free open-source tool + Claude AI Video Editing ebook: earnwithskill.alltoolfree.site",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT",
+  "author": "Sajidur",
+  "homepage": "https://earnwithskill.alltoolfree.site/product/claude-video-editing",
+  "keywords": [
+    "word by word captions",
+    "karaoke subtitles ass",
+    "caption timing generator"
+  ]
+}
